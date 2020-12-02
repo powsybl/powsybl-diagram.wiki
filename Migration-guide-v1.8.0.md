@@ -9,4 +9,4 @@ In this release the default behaviour for feeder arrows is the following: active
 
 # Upgrade powsybl-core version
 
-In this release, powsybl-core version has been updated from version 3.7.1 to 3.8.0. This does not create any migration issue with powsybl-line-diagram, but if you are also using powsybl-core directly, please refer to [powsybl-core migration guide](https://github.com/powsybl/powsybl-core/wiki/Migration-guide-v3.8.0) to fix any issue due to that migration.
+In this release, powsybl-core version has been updated from version 3.7.0 to 3.8.0. This does not create any migration issue with powsybl-line-diagram, but if you are also using powsybl-core directly, please refer to [powsybl-core migration guide](https://github.com/powsybl/powsybl-core/wiki/Migration-guide-v3.8.0) to fix any issue due to that migration.
