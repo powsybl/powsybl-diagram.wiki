@@ -8,4 +8,4 @@ Welcome to the powsybl-single-line-diagram wiki!
   - [powsybl-single-line-diagram 1.6.0](Migration-guide-v1.6.0)
   - [powsybl-single-line-diagram 1.7.1](Migration-guide-v1.7.1)
   - [powsybl-single-line-diagram 1.8.0](Migration-guide-v1.8.0)
-  - *[powsybl-single-line-diagram 1.8.0](Migration-guide-v1.8.0) (next release)*
+  - *[powsybl-single-line-diagram 1.8.0](Migration-guide-v1.9.0) (next release)*
