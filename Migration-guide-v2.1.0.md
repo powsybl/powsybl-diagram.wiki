@@ -4,7 +4,6 @@ In this release, powsybl-core version has been updated from version 4.0.0 to 4.1
 
 
 # Graph refactoring
-The [PR #207](https://github.com/powsybl/powsybl-single-line-diagram/pull/207), which allows to draw lines internal to a substation,
+The [PR #207](https://github.com/powsybl/powsybl-single-line-diagram/pull/207), which allows to draw lines internal to a substation, introduced several breaking changes:
 - `Graph` is renamed to `VoltageLevelGraph`
 - `Graph` is now an interface whose subclasses are `VoltageLevelGraph`, `SubstationGraph` and `ZoneGraph`
-- ...
