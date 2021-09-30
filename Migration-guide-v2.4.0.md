@@ -38,5 +38,5 @@ The following node ids and edges ids have been changed in this release:
 - The id of two-windings and three-windings transformers node (`Middle3WTNode`, `Middle2WTNode`, `Feeder2WTNode`) is now equal to the corresponding equipment id.
 - The id of internal nodes is now prefixed with `"FICT_"` and the voltage level id, instead of various suffixes.
 - The id of bus connection nodes is prefixed with `"BUSCO_"`.
-- The name and the equipment id of internal nodes and bus connections are now null. One exception: the equipment id of internal nodes corresponding to iidm nodes at each side of switches/internal connections is equal to number of the node, like it was before.
+- The name and the equipment id of internal nodes and bus connections are now null. One exception: the equipment id of internal nodes corresponding to iidm nodes at each side of switches/internal connections is equal to the number of that iidm node, like it was before.
 - Two-windings and three-windings transformer edges get their id prefixed with `"EDGE_"` instead of suffixed with `"_EDGE"` or `"_edge"`.
