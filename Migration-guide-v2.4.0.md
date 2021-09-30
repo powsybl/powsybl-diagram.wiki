@@ -34,8 +34,9 @@ To remove the JAXB dependency, the file describing the components is now a JSON 
 Coordinates of two-windings/three-windings transformer snakelines are defined through `List<Point>` instead of `List<Double>`, similarly to `Line` snakelines. The classes `TwtEdge` and `LineEdge` classes are then exactly the same, and were therefore merged into a `BranchEdge` class.
 
 # Standardize ids
-- The id of two-windings and three-windings transformers node (`Middle3WTNode`, `Middle2WTNode`, `Feeder2WTNode`) are now equal to the corresponding equipment id.
-- Internal nodes are prefixed with `"FICT_"` and the voltage level id, instead of various suffixes
-- Bus connection nodes are prefixed with `"BUSCO_"`
-- Name and equipment ids of internal nodes and bus connections are now null, except for internal nodes corresponding to iidm nodes at each side of switches/internal connections for which it remains as it was (that is, the string corresponding to the int of the node).
+The following node ids and edges ids have been changed in this release:
+- The id of two-windings and three-windings transformers node (`Middle3WTNode`, `Middle2WTNode`, `Feeder2WTNode`) is now equal to the corresponding equipment id.
+- The id of internal nodes is now prefixed with `"FICT_"` and the voltage level id, instead of various suffixes.
+- The id of bus connection nodes is prefixed with `"BUSCO_"`.
+- The name and the equipment id of internal nodes and bus connections are now null. One exception: the equipment id of internal nodes corresponding to iidm nodes at each side of switches/internal connections is equal to number of the node, like it was before.
 - Two-windings and three-windings transformer edges get their id prefixed with `"EDGE_"` instead of suffixed with `"_EDGE"` or `"_edge"`.
