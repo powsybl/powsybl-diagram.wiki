@@ -1,0 +1,3 @@
+# Migrate powsybl-core version to v4.5.0
+
+In this release, powsybl-core version has been updated from version 4.4.0 to 4.5.0. From this release of powsybl-single-line-diagram, `com.powsybl.sld.styles.BaseVoltageStyle` class has been replaced by `com.powsybl.commons.config.BaseVoltagesConfig` of powsybl-commons artifact. Aside this, no other migration issue should affect you on powsybl-line-diagram. Nonetheless, if you are also using powsybl-core directly, please refer to [powsybl-core migration guide](https://github.com/powsybl/powsybl-core/wiki/Migration-guide-v4.5.0) to fix any issue due to that migration.
