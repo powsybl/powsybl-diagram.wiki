@@ -33,7 +33,7 @@ This simpler API introduced following changes or new behaviours:
 
 
 ## SVGWriter API simplified
-In this release, the SVGWriter interface has been simplified and can now be considered as internal. All methods have been replaced by a single one:
+In this release, the SVGWriter interface has been simplified. All methods have been replaced by a single one:
 ```
 GraphMetadata write(String prefixId, Graph graph, DiagramLabelProvider initProvider, DiagramStyleProvider styleProvider, Writer writer);
 ```
