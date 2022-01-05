@@ -31,7 +31,7 @@ This simpler API introduced following changes or new behaviours:
 ## SVGWriter API simplified
 In this release, the SVGWriter interface has been simplified and can now be considered as internal. All methods have been replaced by a single one:
 ```
-SVGWriter GraphMetadata write(String prefixId, Graph graph, DiagramLabelProvider initProvider, DiagramStyleProvider styleProvider, Writer writer);
+GraphMetadata write(String prefixId, Graph graph, DiagramLabelProvider initProvider, DiagramStyleProvider styleProvider, Writer writer);
 ```
 If you were using the methods with a `Writer` this change should be transparent.
 If you were using the methods with a `Path`, either use the new `SingleLineDiagram` API, or create a `Writer` from your `Path`.
