@@ -1,3 +1,7 @@
+# Migrate powsybl-core version to v4.6.0
+
+In this release, powsybl-core version has been updated from version 4.5.1 to 4.6.0. From this release, the `base-voltages.yml` default file is in powsybl-commons artifact from powsybl-core, instead of in each repository using this configuration class. This allows a unique configuration file across the full powsybl ecosystem. Aside this, no other migration issue should affect you on powsybl-line-diagram. Nonetheless, if you are also using powsybl-core directly, please refer to [powsybl-core migration guide](https://github.com/powsybl/powsybl-core/wiki/Migration-guide-v4.6.0) to fix any issue due to that migration.
+
 # API simplified
 
 ## Diagram API simplified
