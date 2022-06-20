@@ -21,7 +21,7 @@ When an intern cell is flat, the bus connection node are now hidden, thanks to t
 ```
 
 ## Bus connection changes
-A trick used before the introduction of CSS variables has been fixed in this release, leading to the following changes in `ConvergenceLibrary/components.css`:
+A trick used before the introduction of CSS variables has been cleaned up in this release, leading to the following changes in `ConvergenceLibrary/components.css`:
 Before
 ```css
 .sld-bus-connection {stroke: var(--sld-vl-color, black); stroke-width: 4; fill: none}
