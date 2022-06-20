@@ -1,7 +1,7 @@
 # CSS changes
 
 ## Load break switches
-The load break switches now have the same rendering as breakers, leading to the following changes in `ConvergenceLibrary/components.css`:
+Starting from this release, the load break switches have the same rendering as breakers, leading to the following changes in `ConvergenceLibrary/components.css`:
 
 Before
 ```css
@@ -21,7 +21,7 @@ When an intern cell is flat, the bus connection node are now hidden, thanks to t
 ```
 
 ## Bus connection changes
-An old trick used before the introduction of CSS variables has been fixed, leading to the following changes in `ConvergenceLibrary/components.css`:
+A trick used before the introduction of CSS variables has been fixed in this release, leading to the following changes in `ConvergenceLibrary/components.css`:
 Before
 ```css
 .sld-bus-connection {stroke: var(--sld-vl-color, black); stroke-width: 4; fill: none}
