@@ -1,5 +1,8 @@
 # powsybl-single-line-diagram
 
+## `LayoutParameter` changes
+`feederInfoPrecision` has been removed, as it was in conflict with the new way of dealing precision, based on the value unit: `voltageValuePrecision`, `angleValuePrecision`, `powerValuePrecision`.
+
 ## CSS changes
 
 ### New class `sld-feeder-info` to discriminate the elements generated from a `FeederInfo`
