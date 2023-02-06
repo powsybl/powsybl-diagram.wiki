@@ -9,3 +9,4 @@
                 || ComponentTypeName.VSC_CONVERTER_STATION.equals(node.getComponentType())
                 || ComponentTypeName.LINE.equals(node.getComponentType());
 ```
+
