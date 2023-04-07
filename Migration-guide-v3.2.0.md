@@ -54,399 +54,42 @@ with
 new StyleProvidersList(new NominalVoltageStyleProvider(), new HighlightLineStateStyleProvider(network));
 ```
 
+## Component library change
+Three library components have been added in this release which were not displayed before, therefore if you're interested by one of them and if you have got your own component library, you should add in your library:
+- a component of componentType `BATTERY` and styleClass `sld-battery` for displaying batteries
+- a component of componentType `UNKNOWN_COMPONENT` and styleClass `sld-unknown` for displaying an default component if one component is missing in your library
+- a component of componentType `ARROW_CURRENT` and styleClass `sld-current` for displaying the value of the current as a feeder info
+
+
 ## CSS changes
 
 ### components.css
 
+The styles corresponding to the new components should be added if you're customizing the given CSS, knowing that the CSS provided gives the following values:
+
 #### In ConvergenceLibrary
-
-Before
 ```css
-...
-.sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}
-/* Stroke --sld-vl-color with fallback blue */
-.sld-load {stroke: var(--sld-vl-color, blue); fill: none}
-.sld-generator {stroke: var(--sld-vl-color, blue); fill: none}
-.sld-two-wt {stroke: var(--sld-vl-color, blue); fill: none}
-...
-.sld-node {stroke: none; fill: black}
-.sld-flash {stroke: none; fill: black}
-.sld-lock {stroke: none; fill: black}
-/* Fonts */
-.sld-label {stroke: none; fill: black; font: 8px serif}
-...
-.sld-feeder-info.sld-active-power {fill:black}
-.sld-feeder-info.sld-reactive-power {fill:blue}
-.sld-frame {fill: var(--sld-background-color, transparent)}
-/* Stroke maroon for fictitious switch */
-```
-
-After
-```css
-...
-.sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}
-/* Stroke --sld-vl-color with fallback blue */
-.sld-load {stroke: var(--sld-vl-color, blue); fill: none}
 .sld-battery {stroke: var(--sld-vl-color, blue); fill: none}
-.sld-generator {stroke: var(--sld-vl-color, blue); fill: none}
-.sld-two-wt {stroke: var(--sld-vl-color, blue); fill: none}
-...
-.sld-node {stroke: none; fill: black}
-.sld-flash {stroke: none; fill: black}
-.sld-lock {stroke: none; fill: black}
 .sld-unknown {stroke: none; fill: black}
-/* Fonts */
-.sld-label {stroke: none; fill: black; font: 8px serif}
-...
-.sld-feeder-info.sld-active-power {fill:black}
-.sld-feeder-info.sld-reactive-power {fill:blue}
 .sld-feeder-info.sld-current {fill:purple}
-.sld-frame {fill: var(--sld-background-color, transparent)}
-/* Stroke maroon for fictitious switch */
-```
-There are also changes in the corresponding components.json file: 
-
-Before
-```json
-{{[
-    "fileName" : "load.svg"
-     ],
-    "styleClass" : "sld-load"
-  }, 
-
-
-
-
-{
-    "type" : "GENERATOR",
-    "anchorPoints" : [ {   }    ]
-}
-
-
-
-
-{"styleClass" : "sld-lock"
-
-  }, {
-    "type" : "ARROW_ACTIVE",
-
-
-
-[
-   "styleClass" : "sld-arrow-in"
-     ],
-    "styleClass" : "sld-reactive-power"
-  
-```
-
-After
-```json
-{
-{[ "fileName" : "load.svg"
-     ],
-    "styleClass" : "sld-load"
-  }, {
-    "type" : "BATTERY",
-    "anchorPoints" : [ {
-      "x" : 0,
-      "y" : -4,
-      "orientation" : "VERTICAL"
-    }, {
-      "x" : 0,
-      "y" : 5,
-      "orientation" : "VERTICAL"
-    } ],
-    "size" : {
-      "width" : 16.0,
-      "height" : 10.0
-    },
-    "transformations" : {},
-    "subComponents" : [ {
-      "name" : "BATTERY",
-      "fileName" : "battery.svg"
-    } ],
-    "styleClass" : "sld-battery"
-  }, {
-    "type" : "GENERATOR",
-    "anchorPoints" : [ {}]
-
-
-
-
-{
-"styleClass" : "sld-lock"
-  }, {
-    "type" : "UNKNOWN_COMPONENT",
-    "anchorPoints" : [ {
-      "x" : 0.0,
-      "y" : -5.5,
-      "orientation" : "VERTICAL"
-    }, {
-      "x" : 0.0,
-      "y" : 5.5,
-      "orientation" : "VERTICAL"
-    }, {
-      "x" : -9.5,
-      "y" : 0.0,
-      "orientation" : "HORIZONTAL"
-    }, {
-      "x" : 9.5,
-      "y" : 0.0,
-      "orientation" : "HORIZONTAL"
-    } ],
-    "size" : {
-      "width" : 20.0,
-      "height" : 20.0
-    },
-    "transformations" : {},
-    "subComponents" : [ {
-      "name" : "UNKNOWN_COMPONENT",
-      "fileName" : "unknown-component.svg"
-    } ],
-    "styleClass" : "sld-unknown"
-  },{
-    "type" : "ARROW_ACTIVE",
-
-
-
-
-[{
-
-
-   "styleClass" : "sld-arrow-in"
-    }],
-    "styleClass" : "sld-reactive-power"
-  }, {
-    "type": "ARROW_CURRENT",
-    "size": {
-      "width": 10.0,
-      "height": 10.0
-    },
-    "transformations": {
-      "LEFT": "ROTATION",
-      "RIGHT": "ROTATION"
-    },
-    "subComponents": [
-      {
-        "name": "UP",
-        "fileName": "arrow-up.svg",
-        "styleClass": "sld-arrow-out"
-      },
-      {
-        "name": "DOWN",
-        "fileName": "arrow-down.svg",
-        "styleClass": "sld-arrow-in"
-      }
-    ],
-    "styleClass": "sld-current"
-  }
-}
 ```
 
 #### In FlatDesignLibrary
-
-Before
-
 ```css
-.sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}
-.sld-load {fill: var(--sld-vl-color, blue)}
-.sld-generator {fill: var(--sld-vl-color, blue)}
-.sld-winding {fill: var(--sld-vl-color, blue)}
-...
-.sld-node {stroke: none; fill: black}
-.sld-flash {stroke: none; fill: black}
-.sld-lock {stroke: none; fill: black}
-/* Fonts */
-.sld-label {stroke: none; fill: black; font: 8px serif}
-...
-.sld-feeder-info.sld-active-power {fill: #37474f}
-.sld-feeder-info.sld-reactive-power {fill: #0277bd}
-.sld-frame {fill: var(--sld-background-color, transparent)}
-/* fictitious switches and busbar */
-...
-```
-
-After
-```css
-.sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}
-.sld-load {fill: var(--sld-vl-color, blue)}
 .sld-battery {fill: var(--sld-vl-color, blue)}
-.sld-generator {fill: var(--sld-vl-color, blue)}
-.sld-winding {fill: var(--sld-vl-color, blue)}
-...
-.sld-node {stroke: none; fill: black}
-.sld-flash {stroke: none; fill: black}
-.sld-lock {stroke: none; fill: black}
 .sld-unknown {stroke: none; fill: black}
-/* Fonts */
-.sld-label {stroke: none; fill: black; font: 8px serif}
-...
-.sld-feeder-info.sld-active-power {fill: #37474f}
-.sld-feeder-info.sld-reactive-power {fill: #0277bd}
 .sld-feeder-info.sld-current {fill:#800080}
-.sld-frame {fill: var(--sld-background-color, transparent)}
-/* fictitious switches and busbar */
-...
-```
-
-There are also changes in the corresponding components.json file: 
-
-Before
-```json
-      "styleClass": "sld-load"
-    
-
-    {
-      "type": "GENERATOR",
-      "anchorPoints": [
-
-
-
-
- "styleClass": "sld-node"
-    
-
-    {
-      "type": "ARROW_ACTIVE",
-
-
-
-
-
-      "styleClass": "sld-reactive-power"
-    }
-  ]
-}
-```
-
-After
-```json
-      "styleClass": "sld-load"
-    
-
-    {
-      "type": "BATTERY",
-      "anchorPoints": [
-        {
-          "x": 0,
-          "y": -4.5,
-          "orientation": "VERTICAL"
-        },
-        {
-          "x": 0,
-          "y": 6,
-          "orientation": "VERTICAL"
-        }
-      ],
-      "size": {
-        "width": 16.0,
-        "height": 12.0
-      },
-      "subComponents": [
-        {
-          "name": "BATTERY",
-          "fileName": "battery.svg"
-        }
-      ],
-      "styleClass": "sld-battery"
-    },
-    {
-      "type": "GENERATOR",
-      "anchorPoints": [
-
-
-
-
-
-"styleClass": "sld-node"
-    
-
-    {
-      "type" : "UNKNOWN_COMPONENT",
-      "anchorPoints" : [ {
-        "x" : 0.0,
-        "y" : -5.5,
-        "orientation" : "VERTICAL"
-      }, {
-        "x" : 0.0,
-        "y" : 5.5,
-        "orientation" : "VERTICAL"
-      }, {
-        "x" : -9.5,
-        "y" : 0.0,
-        "orientation" : "HORIZONTAL"
-      }, {
-        "x" : 9.5,
-        "y" : 0.0,
-        "orientation" : "HORIZONTAL"
-      } ],
-      "size" : {
-        "width" : 20.0,
-        "height" : 20.0
-      },
-      "transformations" : {},
-      "subComponents" : [ {
-        "name" : "UNKNOWN_COMPONENT",
-        "fileName" : "unknown-component.svg"
-      } ],
-      "styleClass" : "sld-unknown"
-    },
-    {
-      "type": "ARROW_ACTIVE",
-
-
-
-
-    }
-
-
-
-
-    {
-
-
-
-
-      "styleClass": "sld-reactive-power"
-    }, {
-      "type": "ARROW_CURRENT",
-      "size": {
-        "width": 10.0,
-        "height": 10.0
-      },
-      "transformations": {
-        "LEFT": "ROTATION",
-        "RIGHT": "ROTATION"
-      },
-      "subComponents": [
-        {
-          "name": "UP",
-          "fileName": "arrow-up.svg",
-          "styleClass": "sld-arrow-out"
-        },
-        {
-          "name": "DOWN",
-          "fileName": "arrow-down.svg",
-         "styleClass": "sld-arrow-in"
-        }
-      ],
-      "styleClass": "sld-current"
-    }
-  ]
-}
 ```
 
 ### In tautologies.css
 
 Before
 ```css
-.sld-bottom-feeder .sld-label {dominant-baseline: hanging}
 .sld-active-power .sld-label {dominant-baseline: middle}
 .sld-reactive-power .sld-label {dominant-baseline: middle}
 ```
 After
 ```css
-.sld-bottom-feeder .sld-label {dominant-baseline: hanging}
 .sld-active-power .sld-label {dominant-baseline: mathematical}
 .sld-reactive-power .sld-label {dominant-baseline: mathematical}
 .sld-current .sld-label {dominant-baseline: mathematical}
@@ -458,19 +101,13 @@ After
 
 ### In nominalStyle.css and in topologicalStyle.css
 
-Before
+The following class styles have been removed:
 ```css
-.nad-active path {stroke: none; fill: #546e7a}
 .nad-active {visibility: visible}
 .nad-reactive {visibility: hidden}
-.nad-reactive path {stroke: none; fill: #0277bd}
-.nad-text-background {flood-color: #90a4aeaa}
 ```
 
-After
+The following class style has been added:
 ```css
-.nad-active path {stroke: none; fill: #546e7a}
-.nad-reactive path {stroke: none; fill: #0277bd}
 .nad-current path {stroke: none; fill: #bd4802}
-.nad-text-background {flood-color: #90a4aeaa}
 ```
