@@ -217,7 +217,7 @@ After
     "styleClass": "sld-current"
   }]
 }
-```json
+```
 
 #### In FlatDesignLibrary
 
