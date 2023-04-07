@@ -108,6 +108,7 @@ There are also changes in the corresponding components.json file:
 
 Before
 ```json
+{{[
     "fileName" : "load.svg"
     } ],
     "styleClass" : "sld-load"
@@ -131,17 +132,17 @@ Before
 
 
 
-
+[
    "styleClass" : "sld-arrow-in"
     } ],
     "styleClass" : "sld-reactive-power"
-  } ]
-}
+  
 ```
 
 After
 ```json
-      "fileName" : "load.svg"
+{
+{[ "fileName" : "load.svg"
     } ],
     "styleClass" : "sld-load"
   }, {
@@ -167,12 +168,12 @@ After
     "styleClass" : "sld-battery"
   }, {
     "type" : "GENERATOR",
-    "anchorPoints" : [ {
+    "anchorPoints" : [ {}]
 
 
 
 
-
+{
 "styleClass" : "sld-lock"
   }, {
     "type" : "UNKNOWN_COMPONENT",
@@ -209,9 +210,11 @@ After
 
 
 
+[{
+
 
    "styleClass" : "sld-arrow-in"
-    } ],
+    }],
     "styleClass" : "sld-reactive-power"
   }, {
     "type": "ARROW_CURRENT",
@@ -295,12 +298,19 @@ Before
     {
       "type": "GENERATOR",
       "anchorPoints": [
-...
+
+
+
+
  "styleClass": "sld-node"
     },
     {
       "type": "ARROW_ACTIVE",
-...
+
+
+
+
+
  ],
       "styleClass": "sld-reactive-power"
     }
@@ -341,7 +351,11 @@ After
     {
       "type": "GENERATOR",
       "anchorPoints": [
-...
+
+
+
+
+
 "styleClass": "sld-node"
     },
     {
@@ -376,11 +390,20 @@ After
     },
     {
       "type": "ARROW_ACTIVE",
-...
+
+
+
+
     }
-...
+
+
+
+
     {
-...
+
+
+
+
       "styleClass": "sld-reactive-power"
     }, {
       "type": "ARROW_CURRENT",
