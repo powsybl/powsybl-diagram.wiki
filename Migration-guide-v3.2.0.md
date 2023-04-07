@@ -294,7 +294,8 @@ There are also changes in the corresponding components.json file:
 Before
 ```json
       "styleClass": "sld-load"
-    },
+    
+
     {
       "type": "GENERATOR",
       "anchorPoints": [
@@ -303,7 +304,8 @@ Before
 
 
  "styleClass": "sld-node"
-    },
+    
+
     {
       "type": "ARROW_ACTIVE",
 
@@ -311,7 +313,6 @@ Before
 
 
 
- ],
       "styleClass": "sld-reactive-power"
     }
   ]
@@ -321,7 +322,8 @@ Before
 After
 ```json
       "styleClass": "sld-load"
-    },
+    
+
     {
       "type": "BATTERY",
       "anchorPoints": [
@@ -357,7 +359,8 @@ After
 
 
 "styleClass": "sld-node"
-    },
+    
+
     {
       "type" : "UNKNOWN_COMPONENT",
       "anchorPoints" : [ {
