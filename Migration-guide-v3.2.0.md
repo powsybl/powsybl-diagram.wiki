@@ -56,11 +56,9 @@ new StyleProvidersList(new NominalVoltageStyleProvider(), new HighlightLineState
 
 ## CSS changes
 
-### For single-line diagrams
+### components.css
 
-#### components.css
-
-##### In ConvergenceLibrary
+#### In ConvergenceLibrary
 
 Before
 ```css
@@ -89,20 +87,20 @@ After
 .sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}
 /* Stroke --sld-vl-color with fallback blue */
 .sld-load {stroke: var(--sld-vl-color, blue); fill: none}
-**.sld-battery {stroke: var(--sld-vl-color, blue); fill: none}**
+.sld-battery {stroke: var(--sld-vl-color, blue); fill: none}
 .sld-generator {stroke: var(--sld-vl-color, blue); fill: none}
 .sld-two-wt {stroke: var(--sld-vl-color, blue); fill: none}
 ...
 .sld-node {stroke: none; fill: black}
 .sld-flash {stroke: none; fill: black}
 .sld-lock {stroke: none; fill: black}
-**.sld-unknown {stroke: none; fill: black}**
+.sld-unknown {stroke: none; fill: black}
 /* Fonts */
 .sld-label {stroke: none; fill: black; font: 8px serif}
 ...
 .sld-feeder-info.sld-active-power {fill:black}
 .sld-feeder-info.sld-reactive-power {fill:blue}
-**.sld-feeder-info.sld-current {fill:purple}**
+.sld-feeder-info.sld-current {fill:purple}
 .sld-frame {fill: var(--sld-background-color, transparent)}
 /* Stroke maroon for fictitious switch */
 ```
@@ -133,95 +131,95 @@ After
       "fileName" : "load.svg"
     } ],
     "styleClass" : "sld-load"
-  }, **{**
-    **"type" : "BATTERY",**
-    **"anchorPoints" : [ {**
-      **"x" : 0,**
-      **"y" : -4,**
-      **"orientation" : "VERTICAL"**
-    **}, {**
-      **"x" : 0,**
-      **"y" : 5,**
-      **"orientation" : "VERTICAL"**
-    **} ],**
-    **"size" : {**
-      **"width" : 16.0,**
-      **"height" : 10.0**
-    **},**
-    **"transformations" : {},**
-    **"subComponents" : [ {**
-      **"name" : "BATTERY",**
-      **"fileName" : "battery.svg"**
-    **} ],**
-    **"styleClass" : "sld-battery"**
-  **}**, {
+  }, {
+    "type" : "BATTERY",
+    "anchorPoints" : [ {
+      "x" : 0,
+      "y" : -4,
+      "orientation" : "VERTICAL"
+    }, {
+      "x" : 0,
+      "y" : 5,
+      "orientation" : "VERTICAL"
+    } ],
+    "size" : {
+      "width" : 16.0,
+      "height" : 10.0
+    },
+    "transformations" : {},
+    "subComponents" : [ {
+      "name" : "BATTERY",
+      "fileName" : "battery.svg"
+    } ],
+    "styleClass" : "sld-battery"
+  }, {
     "type" : "GENERATOR",
     "anchorPoints" : [ {
 ...
 "styleClass" : "sld-lock"
-  }, **{**
-    **"type" : "UNKNOWN_COMPONENT",**
-    **"anchorPoints" : [ {**
-      **"x" : 0.0,**
-      **"y" : -5.5,**
-      **"orientation" : "VERTICAL"**
-    **}, {**
-      **"x" : 0.0,**
-      **"y" : 5.5,**
-      **"orientation" : "VERTICAL"**
-    **}, {**
-      **"x" : -9.5,**
-      **"y" : 0.0,**
-      **"orientation" : "HORIZONTAL"**
-    **}, {**
-      **"x" : 9.5,**
-      **"y" : 0.0,**
-      **"orientation" : "HORIZONTAL"**
-    **} ],**
-    **"size" : {**
-      **"width" : 20.0,**
-      **"height" : 20.0**
-    **},**
-    **"transformations" : {},**
-    **"subComponents" : [ {**
-      **"name" : "UNKNOWN_COMPONENT",**
-      **"fileName" : "unknown-component.svg"**
-    **} ],**
-    **"styleClass" : "sld-unknown"**
-  **}**,{
+  }, {
+    "type" : "UNKNOWN_COMPONENT",
+    "anchorPoints" : [ {
+      "x" : 0.0,
+      "y" : -5.5,
+      "orientation" : "VERTICAL"
+    }, {
+      "x" : 0.0,
+      "y" : 5.5,
+      "orientation" : "VERTICAL"
+    }, {
+      "x" : -9.5,
+      "y" : 0.0,
+      "orientation" : "HORIZONTAL"
+    }, {
+      "x" : 9.5,
+      "y" : 0.0,
+      "orientation" : "HORIZONTAL"
+    } ],
+    "size" : {
+      "width" : 20.0,
+      "height" : 20.0
+    },
+    "transformations" : {},
+    "subComponents" : [ {
+      "name" : "UNKNOWN_COMPONENT",
+      "fileName" : "unknown-component.svg"
+    } ],
+    "styleClass" : "sld-unknown"
+  },{
     "type" : "ARROW_ACTIVE",
 ...
    "styleClass" : "sld-arrow-in"
     } ],
     "styleClass" : "sld-reactive-power"
-  }**, {**
-    **"type": "ARROW_CURRENT",**
-    **"size": {**
-      **"width": 10.0,**
-      **"height": 10.0**
-    **},**
-    **"transformations": {**
-      **"LEFT": "ROTATION",**
-      **"RIGHT": "ROTATION"**
-    **},**
-    **"subComponents": [**
-      **{**
-        **"name": "UP",**
-        **"fileName": "arrow-up.svg",**
-        **"styleClass": "sld-arrow-out"**
-      **},**
-      **{**
-        **"name": "DOWN",**
-        **"fileName": "arrow-down.svg",**
-        **"styleClass": "sld-arrow-in"**
-      **}**
-    **],**
-    **"styleClass": "sld-current"**
-  **}**]
+  }, {
+    "type": "ARROW_CURRENT",
+    "size": {
+      "width": 10.0,
+      "height": 10.0
+    },
+    "transformations": {
+      "LEFT": "ROTATION",
+      "RIGHT": "ROTATION"
+    },
+    "subComponents": [
+      {
+        "name": "UP",
+        "fileName": "arrow-up.svg",
+        "styleClass": "sld-arrow-out"
+      },
+      {
+        "name": "DOWN",
+        "fileName": "arrow-down.svg",
+        "styleClass": "sld-arrow-in"
+      }
+    ],
+    "styleClass": "sld-current"
+  }]
 }
 ```json
 
-##### In FlatDesignLibrary
+#### In FlatDesignLibrary
 
 Before
 ```css
@@ -247,14 +245,14 @@ After
 ```css
 .sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}
 .sld-load {fill: var(--sld-vl-color, blue)}
-**.sld-battery {fill: var(--sld-vl-color, blue)}**
+.sld-battery {fill: var(--sld-vl-color, blue)}
 .sld-generator {fill: var(--sld-vl-color, blue)}
 .sld-winding {fill: var(--sld-vl-color, blue)}
 ...
 .sld-node {stroke: none; fill: black}
 .sld-flash {stroke: none; fill: black}
 .sld-lock {stroke: none; fill: black}
-**.sld-unknown {stroke: none; fill: black}**
+.sld-unknown {stroke: none; fill: black}
 /* Fonts */
 .sld-label {stroke: none; fill: black; font: 8px serif}
 ...
@@ -324,70 +322,70 @@ After
 ...
 "styleClass": "sld-node"
     },
-**    {**
-      **"type" : "UNKNOWN_COMPONENT",**
-      **"anchorPoints" : [ {**
-        **"x" : 0.0,**
-        **"y" : -5.5,**
-        **"orientation" : "VERTICAL"**
-      **}, {**
-        **"x" : 0.0,**
-        **"y" : 5.5,**
-        **"orientation" : "VERTICAL"**
-      **}, {**
-        **"x" : -9.5,**
-        **"y" : 0.0,**
-        **"orientation" : "HORIZONTAL"**
-      **}, {**
-        **"x" : 9.5,**
-        **"y" : 0.0,**
-        **"orientation" : "HORIZONTAL"**
-      **} ],**
-      **"size" : {**
-        **"width" : 20.0,**
-        **"height" : 20.0**
-      **},**
-      **"transformations" : {},**
-      **"subComponents" : [ {**
-        **"name" : "UNKNOWN_COMPONENT",**
-        **"fileName" : "unknown-component.svg"**
-      **} ],**
-      **"styleClass" : "sld-unknown"**
-    **},**
+    {
+      "type" : "UNKNOWN_COMPONENT",
+      "anchorPoints" : [ {
+        "x" : 0.0,
+        "y" : -5.5,
+        "orientation" : "VERTICAL"
+      }, {
+        "x" : 0.0,
+        "y" : 5.5,
+        "orientation" : "VERTICAL"
+      }, {
+        "x" : -9.5,
+        "y" : 0.0,
+        "orientation" : "HORIZONTAL"
+      }, {
+        "x" : 9.5,
+        "y" : 0.0,
+        "orientation" : "HORIZONTAL"
+      } ],
+      "size" : {
+        "width" : 20.0,
+        "height" : 20.0
+      },
+      "transformations" : {},
+      "subComponents" : [ {
+        "name" : "UNKNOWN_COMPONENT",
+        "fileName" : "unknown-component.svg"
+      } ],
+      "styleClass" : "sld-unknown"
+    },
     {
       "type": "ARROW_ACTIVE",
 ...
  ],
       "styleClass": "sld-reactive-power"
-    }**, {**
-      **"type": "ARROW_CURRENT",**
-      **"size": {**
-        **"width": 10.0,**
-        **"height": 10.0**
-      **},**
-      **"transformations": {**
-        **"LEFT": "ROTATION",**
-        **"RIGHT": "ROTATION"**
-      **},**
-      **"subComponents": [**
-        **{**
-          **"name": "UP",**
-          **"fileName": "arrow-up.svg",**
-          **"styleClass": "sld-arrow-out"**
-        **},**
-        **{**
-          **"name": "DOWN",**
-          **"fileName": "arrow-down.svg",**
-          **"styleClass": "sld-arrow-in"**
-        **}**
-      **],**
-      **"styleClass": "sld-current"**
-    **}**
+    }, {
+      "type": "ARROW_CURRENT",
+      "size": {
+        "width": 10.0,
+        "height": 10.0
+      },
+      "transformations": {
+        "LEFT": "ROTATION",
+        "RIGHT": "ROTATION"
+      },
+      "subComponents": [
+        {
+          "name": "UP",
+          "fileName": "arrow-up.svg",
+          "styleClass": "sld-arrow-out"
+        },
+        {
+          "name": "DOWN",
+          "fileName": "arrow-down.svg",
+         "styleClass": "sld-arrow-in"
+        }
+      ],
+      "styleClass": "sld-current"
+    }
   ]
 }
 ```
 
-#### In tautologies.css
+### In tautologies.css
 
 Before
 ```css
@@ -398,14 +396,16 @@ Before
 After
 ```css
 .sld-bottom-feeder .sld-label {dominant-baseline: hanging}
-.sld-active-power .sld-label {dominant-baseline: **mathematical**}
-.sld-reactive-power .sld-label {dominant-baseline: **mathematical**}
-**.sld-current .sld-label {dominant-baseline: mathematical}**
+.sld-active-power .sld-label {dominant-baseline: mathematical}
+.sld-reactive-power .sld-label {dominant-baseline: mathematical}
+.sld-current .sld-label {dominant-baseline: mathematical}
 ```
 
-### In network-area diagrams
+# network-area diagrams
 
-#### In nominalStyle.css and in topologicalStyle.css
+## CSS changes
+
+### In nominalStyle.css and in topologicalStyle.css
 
 Before
 ```css
