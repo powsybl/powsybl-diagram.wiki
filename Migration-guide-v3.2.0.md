@@ -110,7 +110,7 @@ Before
 ```json
 {{[
     "fileName" : "load.svg"
-    } ],
+     ],
     "styleClass" : "sld-load"
   }, 
 
