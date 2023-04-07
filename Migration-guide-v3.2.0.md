@@ -39,7 +39,7 @@ new StyleProvidersList(new TopologicalStyleProvider(network), new HighlightLineS
 - a new style provider `StyleProvidersList` has been added to have multiple style providers at once
 
 ### Id escaping
-If you are using id escaping which was in `DiagramStyles` utility class, these methods have been moved to `com.powsybl.sld.util.IdUtil` in this release.
+If you were using id escaping methods which were in `DiagramStyles` utility class, these methods have been moved to `com.powsybl.sld.util.IdUtil` in this release.
 
 ### Style classes
 If you are using style classes constants which were in `DiagramStyles` utility class, this class has been renamed to `com.powsybl.sld.svg.styles.StyleClassConstants` in this release.
@@ -55,17 +55,17 @@ new StyleProvidersList(new NominalVoltageStyleProvider(), new HighlightLineState
 ```
 
 ## Component library change
-Three library components have been added in this release which were not displayed before, therefore if you're interested by one of them and if you have got your own component library, you should add in your library:
-- a component of componentType `BATTERY` and styleClass `sld-battery` for displaying batteries
-- a component of componentType `UNKNOWN_COMPONENT` and styleClass `sld-unknown` for displaying an default component if one component is missing in your library
-- a component of componentType `ARROW_CURRENT` and styleClass `sld-current` for displaying the value of the current as a feeder info
+Three library components have been added in this release which were not displayed before, therefore if you're interested by one of them and if you have got your own component library, you should add in that component library:
+- a component of componentType `BATTERY` and styleClass `sld-battery` for displaying batteries,
+- a component of componentType `UNKNOWN_COMPONENT` and styleClass `sld-unknown` for displaying a default component if one component is missing in your library,
+- a component of componentType `ARROW_CURRENT` and styleClass `sld-current` for displaying the value of the current as a feeder info.
 
 
 ## CSS changes
 
-### components.css
+### In components.css files
 
-The styles corresponding to the new components should be added if you're customizing the given CSS, knowing that the CSS provided gives the following values:
+The styles corresponding to the new components should be added if you're customizing the given CSS, knowing that the CSS provided give the following values:
 
 #### In ConvergenceLibrary
 ```css
