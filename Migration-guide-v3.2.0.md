@@ -108,14 +108,21 @@ There are also changes in the corresponding components.json file:
 
 Before
 ```json
-      "fileName" : "load.svg"
+{
+...
+      [
+...
+     { 
+...
+    "fileName" : "load.svg"
     } ],
     "styleClass" : "sld-load"
   }, {
     "type" : "GENERATOR",
-    "anchorPoints" : [ {
+    "anchorPoints" : [ {...} ...]
+}
+{ ... "styleClass" : "sld-lock"
 ...
-"styleClass" : "sld-lock"
   }, {
     "type" : "ARROW_ACTIVE",
 ...
