@@ -108,24 +108,30 @@ There are also changes in the corresponding components.json file:
 
 Before
 ```json
-{
-...
-      [
-...
-     { 
-...
     "fileName" : "load.svg"
     } ],
     "styleClass" : "sld-load"
-  }, {
+  }, 
+
+
+
+
+{
     "type" : "GENERATOR",
-    "anchorPoints" : [ {...} ...]
+    "anchorPoints" : [ {   }    ]
 }
-{ ... "styleClass" : "sld-lock"
-...
+
+
+
+
+{"styleClass" : "sld-lock"
+
   }, {
     "type" : "ARROW_ACTIVE",
-...
+
+
+
+
    "styleClass" : "sld-arrow-in"
     } ],
     "styleClass" : "sld-reactive-power"
@@ -195,7 +201,11 @@ After
     "styleClass" : "sld-unknown"
   },{
     "type" : "ARROW_ACTIVE",
-...
+
+
+
+
+
    "styleClass" : "sld-arrow-in"
     } ],
     "styleClass" : "sld-reactive-power"
