@@ -124,7 +124,7 @@ Before
     "styleClass" : "sld-reactive-power"
   } ]
 }
-```json
+```
 
 After
 ```json
