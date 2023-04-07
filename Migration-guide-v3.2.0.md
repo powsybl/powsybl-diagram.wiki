@@ -134,7 +134,7 @@ Before
 
 [
    "styleClass" : "sld-arrow-in"
-    } ],
+     ],
     "styleClass" : "sld-reactive-power"
   
 ```
@@ -143,7 +143,7 @@ After
 ```json
 {
 {[ "fileName" : "load.svg"
-    } ],
+     ],
     "styleClass" : "sld-load"
   }, {
     "type" : "BATTERY",
@@ -239,7 +239,7 @@ After
       }
     ],
     "styleClass": "sld-current"
-  }]
+  }
 }
 ```
 
