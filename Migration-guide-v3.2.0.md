@@ -356,7 +356,10 @@ After
     {
       "type": "ARROW_ACTIVE",
 ...
- ],
+    }
+...
+    {
+...
       "styleClass": "sld-reactive-power"
     }, {
       "type": "ARROW_CURRENT",
@@ -402,7 +405,7 @@ After
 .sld-current .sld-label {dominant-baseline: mathematical}
 ```
 
-# network-area diagrams
+# powsybl-network-area-diagram
 
 ## CSS changes
 
