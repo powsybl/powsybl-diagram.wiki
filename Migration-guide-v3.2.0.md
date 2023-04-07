@@ -168,7 +168,11 @@ After
   }, {
     "type" : "GENERATOR",
     "anchorPoints" : [ {
-...
+
+
+
+
+
 "styleClass" : "sld-lock"
   }, {
     "type" : "UNKNOWN_COMPONENT",
