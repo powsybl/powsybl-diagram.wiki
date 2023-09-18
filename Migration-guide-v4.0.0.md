@@ -14,8 +14,31 @@ NetworkAreaDiagram and SingleLineDiagram APIs have been modified to:
 
 
 ### Common
-SldParameters and NadParameters to customize diagrams
+SldParameters and NadParameters are the new classes to use to customize diagrams.
 
+Example for single-line diagrams:
+
+```
+SldParameters sldParameters = new SldParameters()
+                                  .setLayoutParameters(projectCustomizedLayoutParameters)
+                                  .setComponentLibrary(projectCustomizedComponentLibrary);
+
+SingleLineDiagram.draw(myNetwork, "myNetwork", pathToSvgFile, sldParameters);
+
+```
+
+Example for network-area diagrams:
+
+```
+NadParameters nadParameters = new NadParameters()
+                                  .setSvgParameters(projectCustomizedSvgParameters)
+                                  .setLabelProviderFactory(ProjectCustomizedLabelProvider::new)
+                                  .setIdProviderFactory(ProjectCustomizedIntIdProvider::new);
+
+
+NetworkAreaDiagram.draw(myNetwork, pathToSvgFile, nadParameters, VoltageLevelFilter.NO_FILTER);
+
+```
 
 
 ### SLD 
