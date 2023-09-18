@@ -101,4 +101,4 @@ nad.draw(...);
 #### New version
 `NetworkAreaDiagram.draw(...);`
 
-NB: the NetworkAreaDiagram class is now similar to the SingleLineDiagram class which has a SingleLineDiagram.draw(...) static function.
+NB: the NetworkAreaDiagram class is now similar to the SingleLineDiagram class which has a `SingleLineDiagram.draw(...)` static function.
