@@ -4,7 +4,7 @@
 
 ## Rationale
 NetworkAreaDiagram and SingleLineDiagram APIs have been modified to: 
-- Bring more consistency between both APIs, especially now they share the same github repository
+- Bring more consistency between both APIs, especially now they share the same github repository;
 - Offer a better user experience for those who want to play around and customize their diagrams.
 
 
@@ -15,6 +15,7 @@ NetworkAreaDiagram and SingleLineDiagram APIs have been modified to:
 
 ### Common
 SldParameters and NadParameters are the new classes to use to customize diagrams.
+Those two classes contain default parameters for each of their components. Users only need to set the components they want to customize.
 
 Example for single-line diagrams:
 
@@ -40,6 +41,13 @@ NetworkAreaDiagram.draw(myNetwork, pathToSvgFile, nadParameters, VoltageLevelFil
 
 ```
 
+If no customization is needed, plain functions are still available.
+
+Examples:
+```
+NetworkAreaDiagram.draw(network, pathToSvgFile);
+SingleLineDiagram.draw(network, "myNetwork", pathToSvgFile);
+```
 
 ### SLD 
 
