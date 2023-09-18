@@ -1,21 +1,31 @@
 # Diagram APIs modification
 
+
+
 ## Rationale
 NetworkAreaDiagram and SingleLineDiagram APIs have been modified to: 
 - Bring more consistency between both APIs, especially now they share the same github repository
 - Offer a better user experience for those who want to play around and customize their diagrams.
 
+
+
 ## Main changes
+
+
 
 ### Common
 SldParameters and NadParameters to customize diagrams
 
-### SLD
 
-#### Previous version
+
+### SLD 
+
+#### New SvgParameters class
+
+##### Previous version
 Parameters used for layout purposes and parameters used for svg construction purposes were mixed into a single `LayoutParameters` class
 
-#### New version
+##### New version
 Some parameters from the LayoutParameters class have been migrated to a new SvgParameters class:
 * `String prefixId`
 * `String undefinedValueSymbol`
@@ -45,10 +55,13 @@ Some parameters from the LayoutParameters class have been migrated to a new SvgP
 
 NB: the SvgParameters and LayoutParameters distinction was already there for network-area diagrams. Now both diagrams have differenciated LayoutParameters and SvgParameters classes.
 
-### NAD
-The NetworkAreaDiagram draw function is now static:
 
-#### Previous version
+
+### NAD
+
+#### NetworkAreaDiagram draw function is now static
+
+##### Previous version
 `NetworkAreaDiagram nad = new NetworkAreaDiagram(...);`
 `nad.draw(...);`
 
