@@ -62,9 +62,8 @@ NB: the SvgParameters and LayoutParameters distinction was already there for net
 #### NetworkAreaDiagram draw function is now static
 
 ##### Previous version
-`NetworkAreaDiagram nad = new NetworkAreaDiagram(...);`
-
-`nad.draw(...);`
+```NetworkAreaDiagram nad = new NetworkAreaDiagram(...);
+nad.draw(...);```
 
 #### New version
 `NetworkAreaDiagram.draw(...);`
