@@ -120,3 +120,33 @@ After
 .sld-wire.sld-feeder-connected-disconnected {stroke-dasharray: 3,3}
 .sld-wire.sld-feeder-disconnected-connected {stroke: black; stroke-dasharray: 3,3}
 ```
+
+## In ConvergenceLibrary > components.css
+
+Before
+```css
+.sld-vsc {stroke: var(--sld-vl-color, blue); font-size: 7.43px; fill: none}
+```
+
+After
+```css
+.sld-vsc {stroke: var(--sld-vl-color, blue); font-size: 7.43px; fill: none}
+.sld-lcc {stroke: var(--sld-vl-color, blue); font-size: 7.43px; fill: none}
+```
+
+## In FlatDesignLibrary > components.css
+
+Before
+```css
+.sld-lcc {fill: var(--sld-vl-color, blue)}
+```
+
+After
+```css
+.sld-vsc {fill: var(--sld-vl-color, blue)}
+.sld-lcc {fill: var(--sld-vl-color, blue)}
+```
+
+# Update to Java 17
+
+Previous Java versions are not supported anymore.
