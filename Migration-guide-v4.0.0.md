@@ -131,6 +131,8 @@ After
 .sld-lcc {fill: var(--sld-vl-color, blue)}
 ```
 
-# Update to Java 17
+# Compatibility
+
+## Java version support
 
 powsybl-diagram now only supports Java 17 and higher. Please check that your installed SDK is still compatible. If you are using Ubuntu 20.04 LTS and the preinstalled Maven version, you will need to upgrade your Maven version too at least up to a version 3.8.x.
