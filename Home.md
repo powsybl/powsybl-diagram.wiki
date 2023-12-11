@@ -1,4 +1,4 @@
-Welcome to the powsybl-single-line-diagram wiki!
+Welcome to the powsybl-diagram wiki!
 
 # Developer's Guide
 
