@@ -42,7 +42,7 @@ In `nominalStyle.css` and `topologicalStyle.css`
 
 ## Changes in css
 
-In highlightLineStates.css
+In `highlightLineStates.css`
 
 ### Before
 
@@ -57,7 +57,7 @@ In highlightLineStates.css
 
 ## Changes in css
 
-In ConvergenceLibrary > components.css and FlatDesignLibrary > components.css
+In `ConvergenceLibrary > components.css` and `FlatDesignLibrary > components.css`
 
 ### Before
 `.sld-wire {stroke: var(--sld-vl-color, #c80000); fill: none}`
