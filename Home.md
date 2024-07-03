@@ -3,16 +3,20 @@ Welcome to the powsybl-diagram wiki!
 # Developer's Guide
 
 - Latest migration guides
-  - *[powsybl-single-line-diagram 4.1.0](Migration-guide-v4.1.0) (next release)*
+  - [powsybl-single-line-diagram 4.5.0](Migration-guide-v4.5.0)
+  - [powsybl-single-line-diagram 4.4.0](Migration-guide-v4.4.0)
+  - [powsybl-single-line-diagram 4.3.0](Migration-guide-v4.3.0)
+  - [powsybl-single-line-diagram 4.2.0](Migration-guide-v4.2.0)
+  - [powsybl-single-line-diagram 4.1.0](Migration-guide-v4.1.0)
   - [powsybl-single-line-diagram 4.0.0](Migration-guide-v4.0.0)
-  - [powsybl-single-line-diagram 3.2.0](Migration-guide-v3.2.0)
-  - [powsybl-single-line-diagram 3.1.0](Migration-guide-v3.1.0)
-  - [powsybl-single-line-diagram 3.0.0](Migration-guide-v3.0.0)
 
 <details>
   <summary>Click to unfold older migration guides</summary>
 
 - Previous migration guides
+  - [powsybl-single-line-diagram 3.2.0](Migration-guide-v3.2.0)
+  - [powsybl-single-line-diagram 3.1.0](Migration-guide-v3.1.0)
+  - [powsybl-single-line-diagram 3.0.0](Migration-guide-v3.0.0)
   - [powsybl-single-line-diagram 2.13.0](Migration-guide-v2.13.0)
   - [powsybl-single-line-diagram 2.12.0](Migration-guide-v2.12.0)
   - [powsybl-single-line-diagram 2.11.0](Migration-guide-v2.11.0)
