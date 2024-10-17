@@ -159,8 +159,14 @@ In the `Layout` interface, there is a new function to implement:
 
 In `NetworkAreaDiagram`, there are changes in the API. The `draw` functions using the `Writer` have now a new `Writer` (for metadata) as an argument:
 
-`public static void draw(Network network, Writer writer**, Writer metadataWriter**)`
-public static void draw(Network network, Writer writer**, Writer metadataWriter**, String voltageLevelId, int depth)
-public static void draw(Network network, Writer writer, Writer metadataWriter, List<String> voltageLevelIds)
-public static void draw(Network network, Writer writer, Writer metadataWriter, Predicate<VoltageLevel> voltageLevelFilter)
-public static void draw(Network network, Writer writer, Writer metadataWriter, NadParameters param, Predicate<VoltageLevel> voltageLevelFilter)
+`public static void draw(Network network, Writer writer`**`, Writer metadataWriter`**`)`\
+`public static void draw(Network network, Writer writer`**`, Writer metadataWriter`**`, String voltageLevelId, int depth)`\
+`public static void draw(Network network, Writer writer`**`, Writer metadataWriter`**`, List<String> voltageLevelIds)`\
+`public static void draw(Network network, Writer writer`**`, Writer metadataWriter`**`, Predicate<VoltageLevel> voltageLevelFilter)`\
+`public static void draw(Network network, Writer writer`**`, Writer metadataWriter`**`, NadParameters param, Predicate<VoltageLevel> voltageLevelFilter)`\
+
+### Changes in `SvgParameters`
+
+The `edgesForkAperture` attribute is now in degrees.
+
+The `loopEdgesAperture` attribute is now in degrees.
