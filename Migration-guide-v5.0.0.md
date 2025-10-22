@@ -1,5 +1,9 @@
-# Network-area diagrams
+# Java 21
+powsybl-diagram now only supports Java 21 and higher. Please check that your installed SDK is still compatible.
 
+# Network-area diagrams
+## HVDC line edge type
+Starting from this release, in the metadata the type `HvdcLineEdge` has been replaced by either `HvdcLineLccEdge` or `HvdcLineVscEdge` depending on the corresponding converter station type.
 
 ## Simplifying the SVG
 ### LabelProvider changes
