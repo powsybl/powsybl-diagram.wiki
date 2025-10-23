@@ -11,7 +11,7 @@ Starting from this release the `LabelProvider` methods have been refactored as t
 - `getEdgeInfo(g, branchEdge, side)` has been replaced by `getBranchEdgeInfo(branchId, side, branchType)`
 - `getEdgeInfo(g, threeWtEdge)` has been replaced by `getThreeWindingTransformerEdgeInfo(threeWindingTransformerId, side)`
 - `getEdgeInfo(g, injection)` has been replaced by `getInjectionEdgeInfo(injectionId)`
-- `getVoltageLevelDescription(VoltageLevelNode n)`, `getVoltageLevelDetails(VoltageLevelNode n)` and `getLegend(BusNode bn)` have been renplaced by `getVoltageLevelLegend(String voltageLevelId)`
+- `getVoltageLevelDescription(VoltageLevelNode n)`, `getVoltageLevelDetails(VoltageLevelNode n)` and `getBusDescription(BusNode bn)` have been renplaced by `getVoltageLevelLegend(String voltageLevelId)`
 - `getLabel(Edge e)` has been replaced by `getBranchLabel(String branchId)`
 - `getArrowPathDIn()` is now given by `SvgParameters.getArrowPathIn()` instead
 - `getArrowPathDOut()` is now given by `SvgParameters.getArrowPathOut()` instead
