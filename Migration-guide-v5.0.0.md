@@ -83,3 +83,14 @@ All the following breaking changes are only for advanced users of the powsybl-ne
    - The `VoltageLevelNode` constructor needs the `IdProvider`, a (nullable) legendDiagramId and a list of string for both the legend header and legend footer.
    - The `BusNode` constructor needs the `IdProvider` and a (nullable) legend string.
 
+## ForceLayout deprecated
+
+Starting from this release, the `ForceLayout` class has been deprecated in favor of using Layout. The new entrypoint for the util is now `Layout`.
+Before you would write:
+```java
+new ForceLayout(graph).execute();
+```
+Now the equivalent is:
+```java
+Layout.createBasicForceLayout().run(new LayoutContext<>(graph));
+```
