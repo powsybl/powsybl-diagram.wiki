@@ -5,7 +5,7 @@ In `com.powsybl.diagram.util.layout.algorithms.parameters.BasicForceLayoutParame
 - `getFriction` to `getFrictionIntensity`
 
 # NAD
-## Invisible fields metadata
+## TODO
 
 todo
 
