@@ -3,6 +3,7 @@ Welcome to the powsybl-diagram wiki!
 # Developer's Guide
 
 - Latest migration guides
+  - *[powsybl-single-line-diagram 5.3.0](Migration-guide-v5.3.0) (work in progress)*
   - [powsybl-single-line-diagram 5.2.0](Migration-guide-v5.2.0)
   - [powsybl-single-line-diagram 5.1.0](Migration-guide-v5.1.0)
   - [powsybl-single-line-diagram 5.0.0](Migration-guide-v5.0.0)
