@@ -20,6 +20,10 @@ NadParameters parameters = new NadParameters().setLayoutFactory(new BasicForceLa
 NetworkAreaDiagram.draw(network, outputPath, parameters, VoltageLevelFilter.NO_FILTER);
 ```
 
+## Foreign objects
+
+To fix the compatibility of the generated SVGs with Safari and JavaFX, instead of having one `foreignObject` with multiple text boxes inside, we are now back to having multiple `foreignObject`, each with a single text box inside.
+
 ## Parameters
 
 The following parameters were added:
