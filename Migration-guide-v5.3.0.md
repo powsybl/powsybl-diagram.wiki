@@ -20,6 +20,12 @@ NadParameters parameters = new NadParameters().setLayoutFactory(new BasicForceLa
 NetworkAreaDiagram.draw(network, outputPath, parameters, VoltageLevelFilter.NO_FILTER);
 ```
 
+## Parameters
+
+The following parameters were changed:
+- `scaleFactor` (default value: 1) in `LayoutParameters`
+
+
 # SLD
 ## TODO
 todo
