@@ -23,7 +23,10 @@ NetworkAreaDiagram.draw(network, outputPath, parameters, VoltageLevelFilter.NO_F
 ## Parameters
 
 The following parameters were changed:
-- `scaleFactor` (default value: 1) in `LayoutParameters`
+- `scaleFactor` (default value: `1`) in `LayoutParameters`
+- `doubleArrowsDisplayed` (default value: `false`) in `LabelProviderParameters`
+- `doubleArrowShiftFactorArrows` (default value: `1.5`) in `SvgParameters`
+- `doubleArrowShiftFactorText` (default value: `1.8`) in `SvgParameters`
 
 
 # SLD
