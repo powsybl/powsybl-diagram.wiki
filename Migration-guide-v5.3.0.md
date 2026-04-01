@@ -24,6 +24,12 @@ NetworkAreaDiagram.draw(network, outputPath, parameters, VoltageLevelFilter.NO_F
 
 To fix the compatibility of the generated SVGs with Safari and JavaFX, instead of having one `foreignObject` with multiple text boxes inside, we are now back to having multiple `foreignObject`, each with a single text box inside.
 
+## SVG writer
+
+The constructor `SvgWriter(SvgParameters, StyleProvider, NadComponentLibrary, EdgeRouting)` has been replaced by the new constructor `SvgWriter(SvgParameters, NadComponentLibrary, EdgeRouting edgeRouting)`.
+
+If you used to generate the SVG through the method `svgWriter.writeSvg(graph, writer)`, it is now expected that you call the following method before calling writeSvg: `NetworkGraphBuilder.applyStyle(graph, getStyleProvider(network))` 
+
 ## Parameters
 
 The following parameters were added:
