@@ -51,4 +51,4 @@ The following parameters were added:
 - `cgmesUseNames` has been removed from `LayoutParameters`, use parameter `useName` of `SvgParameter` instead.
 
 ## Component library changes
-If you're using your own component library, the components metadata needs to be updated to handle `LEFT` and `RIGHT` transformations due to vertical-busbars voltage levels. 
+If you're using your own component library, the components metadata needs to be updated , due to vertical-busbars voltage levels (feature available in CGMES DL only so far). You need to specify which transformations to operate (if any) for `LEFT` and `RIGHT` components orientation.
