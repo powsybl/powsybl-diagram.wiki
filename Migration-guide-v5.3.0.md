@@ -45,5 +45,10 @@ The following parameters were added:
 
 
 # SLD
-## TODO
-todo
+## CGMES Parameters
+- `cgmesScaleFactor` has been moved from `LayoutParameters` to `CgmesSubstationLayoutFactory`, `CgmesVoltageLevelLayoutFactory`, `CgmesZoneLayoutFactory`
+- `cgmesDiagramName` has been moved from `LayoutParameters` to `CgmesSubstationLayoutFactory`, `CgmesVoltageLevelLayoutFactory`, `CgmesZoneLayoutFactory`. Note that his parameter is now optional: when not specified, the first diagram data in the DL is taken.
+- `cgmesUseNames` has been removed from `LayoutParameters`, use parameter `useName` of `SvgParameter` instead.
+
+## Component library changes
+If you're using your own component library, the components metadata needs to be updated to handle `LEFT` and `RIGHT` transformations due to vertical-busbars voltage levels. 
