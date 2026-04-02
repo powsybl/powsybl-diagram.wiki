@@ -39,6 +39,10 @@ The following parameters were added:
 - `doubleArrowShiftFactorText` (default value: `1.8`) in `SvgParameters`
 - `displayWithAbs` (default value: `false`) in `DefaultLabelProvider`
 
+### Refactoring
+- `EdgeInfoEnum` inner class has been moved from within `com.powsybl.nad.svg.iidm.DefaultLabelProvider` to a separate class `com.powsybl.nad.svg.EdgeInfoEnum`.
+- `EdgeInfoParameters` inner record has been moved from within `com.powsybl.nad.svg.iidm.DefaultLabelProvider` to a separate record `com.powsybl.nad.svg.EdgeInfoParameters`.
+
 
 # SLD
 ## TODO
