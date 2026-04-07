@@ -1,5 +1,30 @@
 # Single-line diagrams
 
+## Components
+If you have added your own custom library with a `components.json` file, its structure has changed: it contains directly the array of components instead of an object with a single components array field.
+
+Before:
+
+```json
+{
+  "components" : [ {
+    "type" : "BREAKER",
+(...)
+    "styleClass": "sld-current"
+  }]
+}
+```
+
+After:
+
+```json
+[ {
+    "type" : "BREAKER",
+(...)
+    "styleClass": "sld-current"
+  }]
+```
+
 ## CSS changes
 ### Topological styles
 The nominal voltage / bus number classes have been separated in two parts; replace for instance
