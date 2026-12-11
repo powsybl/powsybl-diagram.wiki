@@ -3,6 +3,7 @@ Welcome to the powsybl-diagram wiki!
 # Developer's Guide
 
 - Latest migration guides
+  - [powsybl-diagram 5.7.0](Migration-guide-v5.7.0)
   - [powsybl-diagram 5.6.0](Migration-guide-v5.6.0)
   - [powsybl-diagram 5.5.0](Migration-guide-v5.5.0)
   - [powsybl-diagram 5.3.0](Migration-guide-v5.3.0)
