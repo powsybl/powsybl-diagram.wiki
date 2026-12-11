@@ -1,6 +1,3 @@
-# SLD
-
-
 # NAD
 
 ## Refactor `Layout` interface
@@ -28,3 +25,21 @@ Classes that implement `Layout` should add a check to their `run` function to ch
 
 For the use of the new Layout interface, please see `LayoutWithInitialPositionsTest` test class
 
+## Add generator subtype icons
+
+Css change in components.css: 
+
+Before:
+
+```
+.nad-generator {stroke: var(--nad-vl-color, lightgrey); stroke-width: 3; stroke-linecap: round; fill: none}
+.nad-capacitor {stroke: var(--nad-vl-color, lightgrey); stroke-width: 3; fill: none}
+```
+
+After:
+
+```
+.nad-generator {stroke: var(--nad-vl-color, lightgrey); stroke-width: 3; stroke-linecap: round; fill: none}
+.nad-generator-type {stroke: var(--nad-vl-color, lightgrey); stroke-width: 1; stroke-linecap: round; fill: white}
+.nad-capacitor {stroke: var(--nad-vl-color, lightgrey); stroke-width: 3; fill: none}
+```
